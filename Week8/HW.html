@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Responsive Webpage</title>
+
+  <style>
+    * {margin: 0; padding: 0; box-sizing:border-box;}
+    body {font-family: Arial, sans-serif; line-height: 1.6;}
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #eee;
+      padding: 1rem;
+    }
+    header .logo {font-weight: bold;}
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1rem;
+    }
+    nav ul li {position: relative;}
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: white;
+      border: 1px solid #ddd;
+      padding: 0.5rem;
+    }
+    nav ul li:hover ul {display: block;}
+
+    /* HERO */
+    .hero {
+      background: #666;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    .hero button {
+      margin-top: 1rem;
+      padding: 0.7rem 1.2rem;
+      border: none;
+      border-radius: 4px;
+      background: white;
+      color: #333;
+      cursor: pointer;
+    }
+
+    /* MAIN CONTENT */
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .carousel {
+      background: #A4193B;
+      color: white;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .recent {
+      background: #ffdfb9;
+      width: 700px;
+      padding: 1rem;
+    }
+
+    .text {
+      max-width: 900px;
+    }
+
+    .article {
+      background-color: #473E66;
+      color: #ddd;
+      padding: 2rem;
+    }
+    .three-boxes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .three-boxes div {
+      background: #f2f2f2;
+      padding: 1rem;
+    }
+
+    /* FOOTER */
+    footer {
+      display: flex;
+      justify-content: space-between;
+      background: #eee;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav ul {flex-direction: column; display: none;}
+      nav.active ul {display: flex;}
+      .container {grid-template-columns: 1fr;}
+      .three-boxes {grid-template-columns: 1fr;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">WEBSITE LOGO</div>
+    <nav>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+        <li>
+          <a href="#">Products ▾</a>
+          <ul>
+            <li><a href="#">Category 1</a></li>
+            <li><a href="#">Category 2</a></li>
+            <li><a href="#">Category 3</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Start your adventure</h2>
+    <button>Sign up now</button>
+  </section>
+
+  <section class="container">
+    <div class="carousel">[ A laudantium et cupiditate nulla vitae earum possimus error in culpa! ]</div>
+    <aside class="recent">
+      <div class="text">
+      <h3>Recent Articles</h3>
+      <p>Odio dignissim qui blandit</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      <p>Ut wisi enim ad minim.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="article">
+    <h2>Lorem Ipsum</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium odit quasi repellat quam facilis cupiditate illo, culpa dolor eveniet nisi, voluptatibus mollitia quo consequuntur tempore sunt amet officiis reiciendis molestiae.</p>
+  </section>
+
+  <section class="three-boxes">
+    <div>Odio dignissim qui blandit</div>
+    <div>Lorem ipsum dolor sit amet, consectetur adipisicing elit</div>
+    <div>Ut wisi enim ad minim</div>
+  </section>
+
+  <footer>
+    <div>
+      <strong>Contact</strong><br>
+      street 360, phnom penh
+    </div>
+    <div>
+      <strong>Connect</strong><br>
+      🌐 Facebook | Instagram | Twitter
+    </div>
+  </footer>
+
+</body>
+</html>

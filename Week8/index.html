@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Example</title>
+    <style>
+        .container {
+            max-width: 85%;
+            margin: 0 auto;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        
+        .header {
+            background: rgb(186, 127, 18);
+            text-align: center;
+            padding: 10px;
+        }
+        
+        .menu {
+            background: rgb(32, 248, 248);
+            padding: 10px;
+        }
+        
+        .content {
+            display: flex;
+            height: 400px;
+        }
+        
+        .left {
+            background: blue;
+            flex: 1;
+            padding: 10px;
+            color: white;
+        }
+        
+        .center {
+            background: rgb(252, 246, 195);
+            flex: 2;
+            padding: 10px;
+        }
+        
+        .right {
+            background: rgb(251, 57, 76);
+            flex: 1;
+            padding: 10px;
+        }
+        
+        .footer {
+            background: rgb(134, 42, 246);
+            text-align: left;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">Header</div>
+    <div class="menu">Menu</div>
+    <div class="content">
+        <div class="left">left</div>
+        <div class="center">center</div>
+        <div class="right">right</div>
+    </div>
+    <div class="footer">Footer</div>
+</body>
+
+</html>

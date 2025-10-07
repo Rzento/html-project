@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Wellcome to JS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+        function showNextButton(btn1, btn2) {
+            document.getElementById(btn1).style.display = 'none';
+            document.getElementById(btn2).style.display = 'block';
+        }
+
+        function showPreviousButton(btn1, btn2) {
+            document.getElementById(btn1).style.display = 'block';
+            document.getElementById(btn2).style.display = 'none';
+        }
+
+        function playaudio() {
+            let audio = document.getElementById('audio');
+            audio.play();
+        }
+    </script>
+    
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        input[type="button"] {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="button"]:hover {
+            background-color: #0056b3;
+        }
+
+        input[type="button"]:active {
+            background-color: #003e80;
+        }
+
+        input[type="button"]#btn2 {
+            margin-left: 800%;
+        }
+
+        input[type="button"]#btn3 {
+            margin-right: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <input type="button" id="btn1" value="Click Here" onclick="showNextButton('btn1', 'btn2')" /> <br><br><br><br><br><br><br><br><br>
+        <input type="button" id="btn2" value="Then Click Here" style="display:none;" onclick="showNextButton('btn2', 'btn3')" />
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <input type="button" id="btn3" value="Another one" style="display: none;" onclick="playaudio()" />
+        <audio id="audio" src="tiktokio.com_Oxw6RVFpIxZ9TNq1wKPX.mp3"></audio>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Pizza shop</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <style>
+        input[type="text"] {
+            width: 420px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <table border="1" cellspacing="2" cellpadding="10">
+
+            <tr>
+                <td colspan="2" align="center" style="font-size: 25px">
+                    <strong>Pizza Shop 2.0</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Name:</td>
+                <td><input style="width: 420px;" type="text" name="name"></td>
+            </tr>
+
+            <tr>
+                <td>Number:</td>
+                <td><input type="number"></td>
+            </tr>
+
+            <tr>
+                <td>Pizza Toping:</td>
+                <td>
+                    <label for="">
+                    <input type="radio" name="pizza Toping">Supreme <br>
+                    <input type="radio" name="pizza Toping">Vegeterian <br>
+                    <input type="radio" name="pizza Toping">Hawaiirian 
+                    </label>
+            </tr>
+
+            <tr>
+                <td>Pizza Sauce:</td>
+                <td>
+                    <select name="" id="">
+                        <option value="1">Tomato</option>
+                        <option value="2">None</option>
+                        <option value="3">Chille</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Optional Extra:</td>
+                <td align="center">
+                    <input type="checkbox" name="Extra" id="">Extra Cheese
+                    <input type="checkbox" name="Extra" id="">Gluten Free Base
+                    <input type="checkbox" name="Extra" id="">Extra Topping
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="text-align: center; ">
+                    Delivery Instruction:
+                    <textarea name="Instruction" rows="5" cols="70" id=""></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="Send my Order">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>
